@@ -8,7 +8,7 @@ public class DockerController {
 	
 	@GetMapping("/docker")
 	public String dockDemo() {
-		return "welcome to docker";
+		return "welcome to docker ibm";
 	}
 
 }
